@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">Foresight</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Overview</string>
+    <string name="nav_analyze">Analyze</string>
+    <string name="nav_opportunities">Future</string>
+    <string name="nav_history">Reports</string>
+
+    <!-- Notice / Mode -->
+    <string name="notice_sample_ai_title">Sample AI Outlook</string>
+    <string name="notice_sample_ai_body">Charts and forecasts are calculated directly from your numbers. Strategic narratives use sample templates — enable Firebase to connect live Gemini AI.</string>
+    <string name="notice_sample_ai_short">Sample outlook · Enable Firebase for live Gemini AI</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Business Intelligence Studio</string>
+    <string name="home_hero_title">See what grows next</string>
+    <string name="home_hero_subtitle">Turn raw sales, product, or revenue data into clear future growth forecasts.</string>
+    <string name="home_cta_analyze">Analyze Data</string>
+    <string name="home_templates_title">Quick-Start Datasets</string>
+    <string name="home_templates_subtitle">Load a realistic business dataset in one tap</string>
+    <string name="home_recent_title">Recent Analyses</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_stat_reports">Saved</string>
+    <string name="home_stat_growth">Top Growth</string>
+    <string name="home_stat_confidence">Avg Health</string>
+    <string name="home_stat_bets">Growth Bets</string>
+    <string name="home_empty_title">No analyses yet</string>
+    <string name="home_empty_subtitle">Pick a quick-start template above or paste your own CSV data to forecast future winners.</string>
+
+    <!-- Analyze Studio -->
+    <string name="analyze_title">Data Analyst Studio</string>
+    <string name="analyze_subtitle">Paste CSV, rows, or import a file to uncover future growth drivers.</string>
+    <string name="analyze_field_title">Analysis Title</string>
+    <string name="analyze_field_title_hint">e.g. Retail Sales Q1–Q4 2026</string>
+    <string name="analyze_field_industry">Industry</string>
+    <string name="analyze_field_horizon">Forecast Horizon</string>
+    <string name="analyze_field_data">Business Data (CSV / Table / Key:Value)</string>
+    <string name="analyze_field_data_hint">Month,Category,Revenue,Cost\nJan,Electronics,42000,28000\nFeb,Electronics,48000,31000</string>
+    <string name="analyze_field_goal">Focus Question (Optional)</string>
+    <string name="analyze_field_goal_hint">Which product or branch should I invest in next?</string>
+    <string name="analyze_import_file">Import CSV/TXT</string>
+    <string name="analyze_load_sample">Sample Data</string>
+    <string name="analyze_clear">Clear</string>
+    <string name="analyze_run_button">Analyze &amp; Forecast Future</string>
+    <string name="analyze_running">Calculating forecasts &amp; future opportunities…</string>
+    <string name="analyze_error_empty_data">Please paste business data or tap Sample Data to begin.</string>
+    <string name="analyze_error_no_numbers">No numeric metrics found. Include numbers like revenue, sales, or growth values.</string>
+
+    <!-- Report Screen -->
+    <string name="report_verdict_title">Executive Outlook</string>
+    <string name="report_health_label">Health</string>
+    <string name="report_projected_growth">Projected Growth</string>
+    <string name="report_trend_chart_title">Trend &amp; Future Forecast</string>
+    <string name="report_trend_chart_subtitle">Solid: actual data · Dashed: linear projection</string>
+    <string name="report_opportunities_title">Future Winning Areas</string>
+    <string name="report_opportunities_subtitle">Ranked by growth velocity, share, and momentum</string>
+    <string name="report_mix_title">Segment Share &amp; Potential</string>
+    <string name="report_risks_title">Risks &amp; Watch Areas</string>
+    <string name="report_roadmap_title">90-Day Action Plan</string>
+    <string name="report_stats_title">Statistical Snapshot</string>
+    <string name="report_share">Share report</string>
+    <string name="report_pin">Pin report</string>
+    <string name="report_unpin">Unpin report</string>
+    <string name="report_delete">Delete report</string>
+    <string name="report_delete_confirm_title">Delete this report?</string>
+    <string name="report_delete_confirm_body">This permanently removes the saved analysis from your device.</string>
+    <string name="report_delete_confirm">Delete</string>
+    <string name="report_cancel">Cancel</string>
+    <string name="report_back">Back</string>
+
+    <!-- Opportunities Screen -->
+    <string name="opportunities_title">Future Opportunity Radar</string>
+    <string name="opportunities_subtitle">Cross-report matrix of your strongest growth segments.</string>
+    <string name="opportunities_matrix_title">Growth vs Share Matrix</string>
+    <string name="opportunities_empty_title">Your radar is waiting</string>
+    <string name="opportunities_empty_body">Analyze a dataset to map high-potential segments, rising stars, and risk zones.</string>
+    <string name="opportunities_empty_cta">Start First Analysis</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Saved Reports</string>
+    <string name="history_search_hint">Search reports or segments…</string>
+    <string name="history_compare">Compare (2)</string>
+    <string name="history_compare_title">Side-by-Side Comparison</string>
+    <string name="history_compare_exit">Done</string>
+    <string name="history_empty_title">No matching reports</string>
+    <string name="history_empty_body">Run a new analysis or clear your search filter.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">Abstract business analytics growth waves banner</string>
+    <string name="cd_empty_illustration">Compass and ascending chart illustration</string>
+    <string name="cd_app_logo">Foresight logo mark</string>
+    <string name="cd_close">Close</string>
+</resources>

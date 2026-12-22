@@ -1,0 +1,6 @@
+{
+  "name": "Foresight",
+  "description": "Data and business analyst app that analyzes your data to forecast trends, highlight future growth opportunities, and recommend strategic actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
